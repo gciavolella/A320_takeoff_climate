@@ -1,0 +1,6 @@
+openap==2.6.2
+numpy
+pandas
+matplotlib
+scipy
+openpyxl
